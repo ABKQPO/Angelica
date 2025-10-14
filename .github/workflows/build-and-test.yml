@@ -4,9 +4,9 @@ name: Build and test
 on:
   pull_request:
   workflow_dispatch:
-    branches: [ master, main ]
+    branches: [ pbrLoaderfix, main ]
   push:
-    branches: [ master, main ]
+    branches: [ pbrLoaderfix, main ]
 
 jobs:
   build-and-test:
